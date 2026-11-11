@@ -2078,5 +2078,29 @@
     "version": "v2",
     "stakerNumber": 248,
     "totalPOS": 11324
+  },
+  {
+    "snapshotDate": "20261111",
+    "epochNumber": 161238170,
+    "chain": "core",
+    "version": "v1",
+    "stakerNumber": 662,
+    "totalPOS": 98161
+  },
+  {
+    "snapshotDate": "20261111",
+    "epochNumber": 161238170,
+    "chain": "espace",
+    "version": "v1",
+    "stakerNumber": 230,
+    "totalPOS": 11539
+  },
+  {
+    "snapshotDate": "20261111",
+    "epochNumber": 161238170,
+    "chain": "espace",
+    "version": "v2",
+    "stakerNumber": 249,
+    "totalPOS": 11257
   }
 ]
