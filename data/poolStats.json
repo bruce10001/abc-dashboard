@@ -2102,5 +2102,29 @@
     "version": "v2",
     "stakerNumber": 249,
     "totalPOS": 11257
+  },
+  {
+    "snapshotDate": "20261121",
+    "epochNumber": 161655836,
+    "chain": "core",
+    "version": "v1",
+    "stakerNumber": 660,
+    "totalPOS": 99093
+  },
+  {
+    "snapshotDate": "20261121",
+    "epochNumber": 161655836,
+    "chain": "espace",
+    "version": "v1",
+    "stakerNumber": 226,
+    "totalPOS": 11410
+  },
+  {
+    "snapshotDate": "20261121",
+    "epochNumber": 161655836,
+    "chain": "espace",
+    "version": "v2",
+    "stakerNumber": 250,
+    "totalPOS": 11345
   }
 ]
